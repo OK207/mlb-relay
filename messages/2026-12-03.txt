@@ -1,0 +1,5 @@
+MLB Picks - Dec 3
+
+No bets: fetch_daily_data.py failed: Run: pip install requests beautifulsoup4
+
+MLB since Nov 16: 0-0, +0.00u
