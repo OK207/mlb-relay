@@ -1,0 +1,240 @@
+{
+  "sport": "nba",
+  "date": "2026-12-04",
+  "fetched_at": "2026-12-04T14:15:53Z",
+  "credits_remaining": "496",
+  "my_books": [
+    "draftkings",
+    "fanduel"
+  ],
+  "events": [
+    {
+      "id": "9a5909940102f54ed4492ad19236373b",
+      "commence": "2026-12-05T00:10:00Z",
+      "date": "2026-12-04",
+      "away": "Philadelphia 76ers",
+      "home": "Atlanta Hawks",
+      "n_books": 9,
+      "ml": {
+        "away": {
+          "fair": 0.5261,
+          "best": -118,
+          "book": "fanduel",
+          "prices": {
+            "draftkings": -120,
+            "fanduel": -118,
+            "betrivers": -117,
+            "betmgm": -118,
+            "lowvig": -120,
+            "betonlineag": -122,
+            "bovada": -125,
+            "mybookieag": -125,
+            "betus": -125
+          }
+        },
+        "home": {
+          "fair": 0.4739,
+          "best": 102,
+          "book": "draftkings",
+          "prices": {
+            "draftkings": 102,
+            "fanduel": 100,
+            "betrivers": -104,
+            "betmgm": -102,
+            "lowvig": 104,
+            "betonlineag": 102,
+            "bovada": 105,
+            "mybookieag": 102,
+            "betus": 105
+          }
+        }
+      },
+      "espn_id": "401909450",
+      "neutral": false,
+      "away_info": {
+        "record": "18-5",
+        "games": 23,
+        "b2b": false,
+        "diff": "+2.1",
+        "last10": "8-2",
+        "home_rec": "10-3",
+        "road_rec": "8-2",
+        "streak": "W2",
+        "injuries": [
+          {
+            "player": "Dean Wade",
+            "status": "Out",
+            "updated": "2026-12-03T22:07",
+            "note": "Wade (hamstring) has been ruled out for Friday's game against Atlanta."
+          },
+          {
+            "player": "Jaylen Brown",
+            "status": "Out",
+            "updated": "2026-12-03T22:04",
+            "note": "Brown (hamstring) is out for Friday's game against Atlanta."
+          },
+          {
+            "player": "Ariel Hukporti",
+            "status": "Out",
+            "updated": "2026-10-06T19:17",
+            "note": "Hukporti has sustained a season-ending ruptured right Achilles tendon, per Shams Charania of ESPN."
+          }
+        ]
+      },
+      "home_info": {
+        "record": "13-8",
+        "games": 21,
+        "b2b": false,
+        "diff": "+3.1",
+        "last10": "6-4",
+        "home_rec": "5-4",
+        "road_rec": "8-4",
+        "streak": "L2",
+        "injuries": [
+          {
+            "player": "Asa Newell",
+            "status": "Out",
+            "updated": "2026-11-17T21:16",
+            "note": "Newell underwent surgery Tuesday for a plantar plate tear in his left great toe, and he will be re-evaluated in approximately four months, Brad Rowland of the L"
+          },
+          {
+            "player": "CJ McCollum",
+            "status": "Out",
+            "updated": "2026-11-17T21:08",
+            "note": "McCollum (calf) will miss at least four weeks, per Brad Rowland of the Locked On Podcast Network."
+          },
+          {
+            "player": "Mouhamed Gueye",
+            "status": "Out",
+            "updated": "2026-11-13T00:06",
+            "note": "Gueye (foot) is ready to begin on-court activities and will be re-evaluated in four weeks, Brad Rowland of the Locked On Podcast Network reports."
+          },
+          {
+            "player": "Henri Veesaar",
+            "status": "Out",
+            "updated": "2026-09-21T19:50",
+            "note": "Veesaar was diagnosed with a torn right ACL and is expected to miss the 2026-27 season, the Hawks announced Monday."
+          }
+        ]
+      }
+    },
+    {
+      "id": "efc7c7c4a8de1f77ebb8ecd5d7282038",
+      "commence": "2026-12-05T02:40:00Z",
+      "date": "2026-12-04",
+      "away": "San Antonio Spurs",
+      "home": "Dallas Mavericks",
+      "n_books": 9,
+      "ml": {
+        "away": {
+          "fair": 0.7369,
+          "best": -337,
+          "book": "draftkings",
+          "prices": {
+            "draftkings": -337,
+            "fanduel": -350,
+            "betrivers": -335,
+            "betmgm": -325,
+            "lowvig": -322,
+            "betonlineag": -325,
+            "bovada": -330,
+            "mybookieag": -360,
+            "betus": -325
+          }
+        },
+        "home": {
+          "fair": 0.2631,
+          "best": 285,
+          "book": "fanduel",
+          "prices": {
+            "draftkings": 271,
+            "fanduel": 285,
+            "betrivers": 260,
+            "betmgm": 270,
+            "lowvig": 267,
+            "betonlineag": 263,
+            "bovada": 265,
+            "mybookieag": 270,
+            "betus": 265
+          }
+        }
+      },
+      "espn_id": "401909451",
+      "neutral": false,
+      "away_info": {
+        "record": "18-5",
+        "games": 23,
+        "b2b": false,
+        "diff": "+10.5",
+        "last10": "7-3",
+        "home_rec": "10-3",
+        "road_rec": "8-2",
+        "streak": "W1",
+        "injuries": [
+          {
+            "player": "Jayden Quaintance",
+            "status": "Out",
+            "updated": "2026-12-03T23:20",
+            "note": "Quaintance (knee) has been ruled out for Friday's game against the Mavericks."
+          },
+          {
+            "player": "Tobias Harris",
+            "status": "Out",
+            "updated": "2026-12-03T23:19",
+            "note": "Harris (calf) is out for Friday's game against the Mavericks."
+          }
+        ]
+      },
+      "home_info": {
+        "record": "12-9",
+        "games": 21,
+        "b2b": false,
+        "diff": "-0.5",
+        "last10": "5-5",
+        "home_rec": "7-4",
+        "road_rec": "5-5",
+        "streak": "L2",
+        "injuries": [
+          {
+            "player": "Marcus Sasser",
+            "status": "Day-To-Day",
+            "updated": "2026-12-03T22:51",
+            "note": "Sasser (leg) is listed as doubtful for Friday's game against the Spurs."
+          },
+          {
+            "player": "Caleb Martin",
+            "status": "Day-To-Day",
+            "updated": "2026-12-03T22:50",
+            "note": "Martin (ankle) is doubtful for Friday's game against the Spurs."
+          },
+          {
+            "player": "Tobi Lawal",
+            "status": "Out",
+            "updated": "2026-12-03T22:48",
+            "note": "Lawal (groin) is questionable for Friday's game against San Antonio."
+          },
+          {
+            "player": "Tarik Biberovic",
+            "status": "Out",
+            "updated": "2026-12-01T23:22",
+            "note": "Biberovic (heel) will remain on the inactive list for Wednesday's game against the Magic."
+          },
+          {
+            "player": "Dereck Lively II",
+            "status": "Out",
+            "updated": "2026-11-29T22:57",
+            "note": "Lively (foot) has been ruled out for Monday's game against Boston."
+          },
+          {
+            "player": "Sergio de Larrea",
+            "status": "Out",
+            "updated": "2026-11-26T23:59",
+            "note": "De Larrea (knee) is out for Friday's game against the Suns."
+          }
+        ]
+      }
+    }
+  ],
+  "notes": [],
+  "season_type": 2
+}
