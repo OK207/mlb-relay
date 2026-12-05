@@ -1,0 +1,239 @@
+{
+  "sport": "nba",
+  "date": "2026-12-05",
+  "fetched_at": "2026-12-05T14:15:50Z",
+  "credits_remaining": "494",
+  "my_books": [
+    "draftkings",
+    "fanduel"
+  ],
+  "events": [
+    {
+      "id": "660e53501179ad96e6e960f9b259529e",
+      "commence": "2026-12-06T00:40:00Z",
+      "date": "2026-12-05",
+      "away": "Boston Celtics",
+      "home": "Detroit Pistons",
+      "n_books": 9,
+      "ml": {
+        "away": {
+          "fair": 0.6541,
+          "best": -200,
+          "book": "fanduel",
+          "prices": {
+            "draftkings": -218,
+            "fanduel": -200,
+            "betrivers": -220,
+            "betmgm": -210,
+            "lowvig": -209,
+            "betonlineag": -210,
+            "bovada": -220,
+            "mybookieag": -206,
+            "betus": -205
+          }
+        },
+        "home": {
+          "fair": 0.3459,
+          "best": 181,
+          "book": "draftkings",
+          "prices": {
+            "draftkings": 181,
+            "fanduel": 168,
+            "betrivers": 175,
+            "betmgm": 175,
+            "lowvig": 182,
+            "betonlineag": 180,
+            "bovada": 180,
+            "mybookieag": 166,
+            "betus": 175
+          }
+        }
+      },
+      "espn_id": "401909452",
+      "neutral": false,
+      "away_info": {
+        "record": "14-8",
+        "games": 22,
+        "b2b": false,
+        "diff": "+8.0",
+        "last10": "4-6",
+        "home_rec": "7-2",
+        "road_rec": "7-6",
+        "streak": "W2",
+        "injuries": []
+      },
+      "home_info": {
+        "record": "14-7",
+        "games": 21,
+        "b2b": false,
+        "diff": "+5.9",
+        "last10": "6-4",
+        "home_rec": "6-4",
+        "road_rec": "8-3",
+        "streak": "W2",
+        "injuries": [
+          {
+            "player": "Ebuka Okorie",
+            "status": "Out",
+            "updated": "2026-12-04T22:19",
+            "note": "Okorie (oblique) is questionable for Saturday's game versus Boston."
+          },
+          {
+            "player": "Cade Cunningham",
+            "status": "Out",
+            "updated": "2026-12-04T22:19",
+            "note": "Cunningham (knee) won't play Saturday against the Celtics."
+          },
+          {
+            "player": "Jalen Duren",
+            "status": "Out",
+            "updated": "2026-12-02T20:03",
+            "note": "Duren is expected to remain sidelined for at least one more week after suffering a left ankle sprain during his rehab for a right hamstring strain, Brett Siegel"
+          },
+          {
+            "player": "Taurean Prince",
+            "status": "Out",
+            "updated": "2026-11-24T18:33",
+            "note": "Prince underwent arthroscopic right knee surgery Nov. 18 and will be re-evaluated in four weeks, Eric Vincent of ClutchPoints.com reports."
+          }
+        ]
+      }
+    },
+    {
+      "id": "c831f17ecf92e2899770e70dd077daad",
+      "commence": "2026-12-06T03:10:00Z",
+      "date": "2026-12-05",
+      "away": "Memphis Grizzlies",
+      "home": "Portland Trail Blazers",
+      "n_books": 9,
+      "ml": {
+        "away": {
+          "fair": 0.3894,
+          "best": 146,
+          "book": "draftkings",
+          "prices": {
+            "draftkings": 146,
+            "fanduel": 144,
+            "betrivers": 148,
+            "betmgm": 145,
+            "lowvig": 150,
+            "betonlineag": 149,
+            "bovada": 155,
+            "mybookieag": 144,
+            "betus": 155
+          }
+        },
+        "home": {
+          "fair": 0.6106,
+          "best": -172,
+          "book": "fanduel",
+          "prices": {
+            "draftkings": -174,
+            "fanduel": -172,
+            "betrivers": -182,
+            "betmgm": -175,
+            "lowvig": -170,
+            "betonlineag": -170,
+            "bovada": -180,
+            "mybookieag": -178,
+            "betus": -180
+          }
+        }
+      },
+      "espn_id": "401909453",
+      "neutral": false,
+      "away_info": {
+        "record": "15-8",
+        "games": 23,
+        "b2b": false,
+        "diff": "+7.0",
+        "last10": "6-4",
+        "home_rec": "5-5",
+        "road_rec": "10-3",
+        "streak": "L3",
+        "injuries": [
+          {
+            "player": "Scotty Pippen Jr.",
+            "status": "Out",
+            "updated": "2026-11-24T23:04",
+            "note": "Pippen (back) is out for Wednesday's game against the Clippers."
+          },
+          {
+            "player": "Cameron Boozer",
+            "status": "Out",
+            "updated": "2026-11-23T23:07",
+            "note": "Boozer (ankle) will be re-evaluated in four weeks, Brett Siegel of ClutchPoints.com reports."
+          },
+          {
+            "player": "Jerami Grant",
+            "status": "Out",
+            "updated": "2026-11-23T04:04",
+            "note": "Grant was diagnosed with a grade 1 left calf strain and will be re-evaluated in two weeks."
+          },
+          {
+            "player": "GG Jackson",
+            "status": "Out",
+            "updated": "2026-11-17T23:18",
+            "note": "Jackson underwent a procedure Wednesday to repair a broken fifth metatarsal in his left foot. He is expected to recover fully and will be re-evaluated in approx"
+          },
+          {
+            "player": "Richie Saunders",
+            "status": "Out",
+            "updated": "2026-11-07T17:24",
+            "note": "Saunders signed a two-way contract with the Grizzlies on Saturday, Shams Charania of ESPN reports."
+          }
+        ]
+      },
+      "home_info": {
+        "record": "15-7",
+        "games": 22,
+        "b2b": false,
+        "diff": "+6.4",
+        "last10": "6-4",
+        "home_rec": "7-3",
+        "road_rec": "8-4",
+        "streak": "W1",
+        "injuries": [
+          {
+            "player": "Yang Hansen",
+            "status": "Out",
+            "updated": "2026-12-05T01:11",
+            "note": "Hansen (ankle) is out for Saturday's game against the Grizzlies."
+          },
+          {
+            "player": "Robert Williams III",
+            "status": "Out",
+            "updated": "2026-12-05T01:10",
+            "note": "Williams (illness) is listed as questionable for Saturday's game against the Grizzlies."
+          },
+          {
+            "player": "Jrue Holiday",
+            "status": "Day-To-Day",
+            "updated": "2026-12-05T01:09",
+            "note": "Holiday is questionable for Saturday's game against the Grizzlies due to left shoulder soreness."
+          },
+          {
+            "player": "Damian Lillard",
+            "status": "Out",
+            "updated": "2026-12-05T01:06",
+            "note": "Lillard (calf) has been ruled out for Saturday's game against Memphis."
+          },
+          {
+            "player": "Vit Krejci",
+            "status": "Out",
+            "updated": "2026-11-11T19:56",
+            "note": "Krejci underwent surgery on his fractured left ankle Wednesday and will be re-evaluated in eight weeks, Brett Siegel of ClutchPoints.com reports."
+          },
+          {
+            "player": "Shaedon Sharpe",
+            "status": "Out",
+            "updated": "2026-08-24T20:23",
+            "note": "Sharpe suffered a torn meniscus in his knee and is expected to miss six months, per Shams Charania of ESPN."
+          }
+        ]
+      }
+    }
+  ],
+  "notes": [],
+  "season_type": 2
+}
