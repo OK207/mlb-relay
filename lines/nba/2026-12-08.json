@@ -1,0 +1,233 @@
+{
+  "sport": "nba",
+  "date": "2026-12-08",
+  "fetched_at": "2026-12-08T14:15:38Z",
+  "credits_remaining": "491",
+  "my_books": [
+    "draftkings",
+    "fanduel"
+  ],
+  "events": [
+    {
+      "id": "d227a4aed470de9d15141e0e5fd3191e",
+      "commence": "2026-12-09T00:10:00Z",
+      "date": "2026-12-08",
+      "away": "Boston Celtics",
+      "home": "Atlanta Hawks",
+      "n_books": 9,
+      "ml": {
+        "away": {
+          "fair": 0.6383,
+          "best": -188,
+          "book": "fanduel",
+          "prices": {
+            "draftkings": -197,
+            "betrivers": -220,
+            "fanduel": -188,
+            "lowvig": -195,
+            "betonlineag": -195,
+            "betmgm": -200,
+            "bovada": -195,
+            "mybookieag": -212,
+            "betus": -195
+          }
+        },
+        "home": {
+          "fair": 0.3617,
+          "best": 165,
+          "book": "draftkings",
+          "prices": {
+            "draftkings": 165,
+            "betrivers": 175,
+            "fanduel": 158,
+            "lowvig": 171,
+            "betonlineag": 170,
+            "betmgm": 160,
+            "bovada": 165,
+            "mybookieag": 170,
+            "betus": 167
+          }
+        }
+      },
+      "espn_id": "401937079",
+      "neutral": false,
+      "away_info": {
+        "record": "15-8",
+        "games": 23,
+        "b2b": false,
+        "diff": "+8.3",
+        "last10": "4-6",
+        "home_rec": "7-2",
+        "road_rec": "8-6",
+        "streak": "W3",
+        "injuries": []
+      },
+      "home_info": {
+        "record": "14-8",
+        "games": 22,
+        "b2b": false,
+        "diff": "+3.4",
+        "last10": "7-3",
+        "home_rec": "6-4",
+        "road_rec": "8-4",
+        "streak": "W1",
+        "injuries": [
+          {
+            "player": "Luguentz Dort",
+            "status": "Out",
+            "updated": "2026-12-07T16:08",
+            "note": "Dort has been diagnosed with an AC joint sprain in his left shoulder and will be re-evaluated in approximately seven to 10 days."
+          },
+          {
+            "player": "Asa Newell",
+            "status": "Out",
+            "updated": "2026-11-17T21:16",
+            "note": "Newell underwent surgery Tuesday for a plantar plate tear in his left great toe, and he will be re-evaluated in approximately four months, Brad Rowland of the L"
+          },
+          {
+            "player": "CJ McCollum",
+            "status": "Out",
+            "updated": "2026-11-17T21:08",
+            "note": "McCollum (calf) will miss at least four weeks, per Brad Rowland of the Locked On Podcast Network."
+          },
+          {
+            "player": "Mouhamed Gueye",
+            "status": "Out",
+            "updated": "2026-11-13T00:06",
+            "note": "Gueye (foot) is ready to begin on-court activities and will be re-evaluated in four weeks, Brad Rowland of the Locked On Podcast Network reports."
+          },
+          {
+            "player": "Henri Veesaar",
+            "status": "Out",
+            "updated": "2026-09-21T19:50",
+            "note": "Veesaar was diagnosed with a torn right ACL and is expected to miss the 2026-27 season, the Hawks announced Monday."
+          }
+        ]
+      }
+    },
+    {
+      "id": "c3b57d1696c9a70238a581ec77f73205",
+      "commence": "2026-12-09T02:40:00Z",
+      "date": "2026-12-08",
+      "away": "San Antonio Spurs",
+      "home": "Memphis Grizzlies",
+      "n_books": 9,
+      "ml": {
+        "away": {
+          "fair": 0.7447,
+          "best": -354,
+          "book": "draftkings",
+          "prices": {
+            "draftkings": -354,
+            "fanduel": -355,
+            "betrivers": -375,
+            "betonlineag": -340,
+            "lowvig": -336,
+            "betmgm": -350,
+            "bovada": -350,
+            "mybookieag": -360,
+            "betus": -340
+          }
+        },
+        "home": {
+          "fair": 0.2553,
+          "best": 285,
+          "book": "fanduel",
+          "prices": {
+            "draftkings": 283,
+            "fanduel": 285,
+            "betrivers": 280,
+            "betonlineag": 274,
+            "lowvig": 278,
+            "betmgm": 290,
+            "bovada": 275,
+            "mybookieag": 270,
+            "betus": 275
+          }
+        }
+      },
+      "espn_id": "401937080",
+      "neutral": false,
+      "away_info": {
+        "record": "19-5",
+        "games": 24,
+        "b2b": false,
+        "diff": "+10.4",
+        "last10": "7-3",
+        "home_rec": "10-3",
+        "road_rec": "9-2",
+        "streak": "W2",
+        "injuries": [
+          {
+            "player": "Tobias Harris",
+            "status": "Out",
+            "updated": "2026-12-07T22:59",
+            "note": "Harris (calf) is out for Tuesday's game against Memphis, Paul Garcia of ProjectSpurs.com reports."
+          },
+          {
+            "player": "Jayden Quaintance",
+            "status": "Out",
+            "updated": "2026-12-03T23:20",
+            "note": "Quaintance (knee) has been ruled out for Friday's game against the Mavericks."
+          }
+        ]
+      },
+      "home_info": {
+        "record": "16-8",
+        "games": 24,
+        "b2b": false,
+        "diff": "+7.3",
+        "last10": "6-4",
+        "home_rec": "5-5",
+        "road_rec": "11-3",
+        "streak": "W1",
+        "injuries": [
+          {
+            "player": "Cedric Coward",
+            "status": "Day-To-Day",
+            "updated": "2026-12-07T23:14",
+            "note": "Coward (calf) is listed as questionable for Tuesday's game against the Spurs."
+          },
+          {
+            "player": "Jerami Grant",
+            "status": "Out",
+            "updated": "2026-12-07T23:09",
+            "note": "Grant (calf) is listed as questionable for Tuesday's game against the Spurs."
+          },
+          {
+            "player": "Scotty Pippen Jr.",
+            "status": "Out",
+            "updated": "2026-12-07T23:08",
+            "note": "Pippen (back) is questionable for Tuesday's game against the Spurs."
+          },
+          {
+            "player": "Ty Jerome",
+            "status": "Day-To-Day",
+            "updated": "2026-12-07T23:07",
+            "note": "Jerome (hamstring) is questionable for Tuesday's game against the Spurs."
+          },
+          {
+            "player": "Cameron Boozer",
+            "status": "Out",
+            "updated": "2026-11-23T23:07",
+            "note": "Boozer (ankle) will be re-evaluated in four weeks, Brett Siegel of ClutchPoints.com reports."
+          },
+          {
+            "player": "GG Jackson",
+            "status": "Out",
+            "updated": "2026-11-17T23:18",
+            "note": "Jackson underwent a procedure Wednesday to repair a broken fifth metatarsal in his left foot. He is expected to recover fully and will be re-evaluated in approx"
+          },
+          {
+            "player": "Richie Saunders",
+            "status": "Out",
+            "updated": "2026-11-07T17:24",
+            "note": "Saunders signed a two-way contract with the Grizzlies on Saturday, Shams Charania of ESPN reports."
+          }
+        ]
+      }
+    }
+  ],
+  "notes": [],
+  "season_type": 2
+}
