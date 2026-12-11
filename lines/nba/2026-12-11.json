@@ -1,0 +1,115 @@
+{
+  "sport": "nba",
+  "date": "2026-12-11",
+  "fetched_at": "2026-12-11T14:15:43Z",
+  "credits_remaining": "489",
+  "my_books": [
+    "draftkings",
+    "fanduel"
+  ],
+  "events": [
+    {
+      "id": "dbacd94b21acb42d8ed42a76ed0f7a73",
+      "commence": "2026-12-12T01:10:00Z",
+      "date": "2026-12-11",
+      "away": "San Antonio Spurs",
+      "home": "Boston Celtics",
+      "n_books": 8,
+      "ml": {
+        "away": {
+          "fair": 0.5427,
+          "best": -126,
+          "book": "fanduel",
+          "prices": {
+            "fanduel": -126,
+            "draftkings": -130,
+            "betrivers": -137,
+            "bovada": -135,
+            "lowvig": -128,
+            "betonlineag": -130,
+            "betmgm": -130,
+            "betus": -130
+          }
+        },
+        "home": {
+          "fair": 0.4573,
+          "best": 110,
+          "book": "draftkings",
+          "prices": {
+            "fanduel": 108,
+            "draftkings": 110,
+            "betrivers": 112,
+            "bovada": 115,
+            "lowvig": 112,
+            "betonlineag": 110,
+            "betmgm": 110,
+            "betus": 110
+          }
+        }
+      },
+      "espn_id": "401909456",
+      "neutral": true,
+      "away_info": {
+        "record": "",
+        "games": null,
+        "b2b": false,
+        "diff": "+10.6",
+        "last10": "8-2",
+        "home_rec": "10-3",
+        "road_rec": "10-2",
+        "streak": "W3",
+        "injuries": [
+          {
+            "player": "Luke Kornet",
+            "status": "Out",
+            "updated": "2026-12-10T17:35",
+            "note": "Kornet (personal) has been ruled out for Friday's NBA Cup championship game against Boston."
+          },
+          {
+            "player": "Tobias Harris",
+            "status": "Out",
+            "updated": "2026-12-10T17:28",
+            "note": "Harris (calf) has been ruled out for Friday's game against Boston."
+          },
+          {
+            "player": "Dylan Harper",
+            "status": "Day-To-Day",
+            "updated": "2026-12-10T17:26",
+            "note": "Harper (ankle) is listed as questionable for Friday's game against Boston."
+          },
+          {
+            "player": "Victor Wembanyama",
+            "status": "Day-To-Day",
+            "updated": "2026-12-10T17:25",
+            "note": "Wembanyama is questionable for Friday's NBA Cup championship game against Boston due to a left knee contusion."
+          },
+          {
+            "player": "Keldon Johnson",
+            "status": "Out",
+            "updated": "2026-12-10T16:22",
+            "note": "Johnson will miss at least a few weeks due to a right hamstring strain, Shams Charania of ESPN reports."
+          },
+          {
+            "player": "Jayden Quaintance",
+            "status": "Out",
+            "updated": "2026-12-03T23:20",
+            "note": "Quaintance (knee) has been ruled out for Friday's game against the Mavericks."
+          }
+        ]
+      },
+      "home_info": {
+        "record": "",
+        "games": null,
+        "b2b": false,
+        "diff": "+8.6",
+        "last10": "5-5",
+        "home_rec": "7-2",
+        "road_rec": "9-6",
+        "streak": "W4",
+        "injuries": []
+      }
+    }
+  ],
+  "notes": [],
+  "season_type": 2
+}
