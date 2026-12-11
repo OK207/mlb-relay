@@ -1,0 +1,530 @@
+{
+  "sport": "ufc",
+  "date": "2026-12-12",
+  "fetched_at": "2026-12-11T22:14:36Z",
+  "credits_remaining": "488",
+  "my_books": [
+    "draftkings",
+    "fanduel"
+  ],
+  "events": [
+    {
+      "id": "a76e5fe6c1ea7ed1398b624857d980fc",
+      "commence": "2026-12-13T04:15:00Z",
+      "date": "2026-12-12",
+      "away": "Diego Lopes",
+      "home": "Charles Oliveira",
+      "n_books": 5,
+      "ml": {
+        "away": {
+          "fair": 0.4202,
+          "best": 130,
+          "book": "draftkings",
+          "prices": {
+            "draftkings": 130,
+            "betonlineag": 132,
+            "betrivers": 123,
+            "fanduel": 120,
+            "bovada": 130
+          }
+        },
+        "home": {
+          "fair": 0.5798,
+          "best": -148,
+          "book": "fanduel",
+          "prices": {
+            "draftkings": -155,
+            "betonlineag": -155,
+            "betrivers": -155,
+            "fanduel": -148,
+            "bovada": -150
+          }
+        }
+      },
+      "event": "UFC 335: Oliveira vs. Lopes",
+      "weight": "Lightweight",
+      "order_from_top": 1,
+      "away_info": {
+        "record": "28-8-0"
+      },
+      "home_info": {
+        "record": "37-11-0"
+      }
+    },
+    {
+      "id": "579d237070d5d36330194867176cb694",
+      "commence": "2026-12-13T03:45:00Z",
+      "date": "2026-12-12",
+      "away": "Alex Pereira",
+      "home": "Sergey Pavlovich",
+      "n_books": 5,
+      "ml": {
+        "away": {
+          "fair": 0.3821,
+          "best": 154,
+          "book": "draftkings",
+          "prices": {
+            "draftkings": 154,
+            "betonlineag": 152,
+            "fanduel": 152,
+            "betrivers": 143,
+            "bovada": 150
+          }
+        },
+        "home": {
+          "fair": 0.6179,
+          "best": -185,
+          "book": "draftkings",
+          "prices": {
+            "draftkings": -185,
+            "betonlineag": -179,
+            "fanduel": -188,
+            "betrivers": -180,
+            "bovada": -175
+          }
+        }
+      },
+      "event": "UFC 335: Oliveira vs. Lopes",
+      "weight": "Heavyweight",
+      "order_from_top": 2,
+      "away_info": {
+        "record": "13-4-0"
+      },
+      "home_info": {
+        "record": "21-3-0"
+      }
+    },
+    {
+      "id": "8b46f803bc4422591dadec99e4448a1a",
+      "commence": "2026-12-13T03:15:00Z",
+      "date": "2026-12-12",
+      "away": "Charles Johnson",
+      "home": "Brandon Moreno",
+      "n_books": 5,
+      "ml": {
+        "away": {
+          "fair": 0.3194,
+          "best": 205,
+          "book": "fanduel",
+          "prices": {
+            "betonlineag": 205,
+            "draftkings": 200,
+            "betrivers": 188,
+            "fanduel": 205,
+            "bovada": 195
+          }
+        },
+        "home": {
+          "fair": 0.6806,
+          "best": -245,
+          "book": "draftkings",
+          "prices": {
+            "betonlineag": -245,
+            "draftkings": -245,
+            "betrivers": -240,
+            "fanduel": -260,
+            "bovada": -235
+          }
+        }
+      },
+      "event": "UFC 335: Oliveira vs. Lopes",
+      "weight": "Flyweight",
+      "order_from_top": 3,
+      "away_info": {
+        "record": "20-9-0"
+      },
+      "home_info": {
+        "record": "24-10-2"
+      }
+    },
+    {
+      "id": "129725e255a593caf7bbcd3ef179eb0e",
+      "commence": "2026-12-13T02:45:00Z",
+      "date": "2026-12-12",
+      "away": "Jared Gordon",
+      "home": "King Green",
+      "n_books": 5,
+      "ml": {
+        "away": {
+          "fair": 0.3258,
+          "best": 198,
+          "book": "fanduel",
+          "prices": {
+            "betonlineag": 197,
+            "betrivers": 188,
+            "fanduel": 198,
+            "bovada": 195,
+            "draftkings": 190
+          }
+        },
+        "home": {
+          "fair": 0.6742,
+          "best": -230,
+          "book": "draftkings",
+          "prices": {
+            "betonlineag": -235,
+            "betrivers": -240,
+            "fanduel": -250,
+            "bovada": -235,
+            "draftkings": -230
+          }
+        }
+      },
+      "event": "UFC 335: Oliveira vs. Lopes",
+      "weight": "Catch Weight",
+      "order_from_top": 4,
+      "away_info": {
+        "record": "21-10-0"
+      },
+      "home_info": {
+        "record": "36-18-1"
+      }
+    },
+    {
+      "id": "e4f85d189e420fb09af770f664174f50",
+      "commence": "2026-12-13T01:45:00Z",
+      "date": "2026-12-12",
+      "away": "Ethyn Ewing",
+      "home": "Kyler Phillips",
+      "n_books": 5,
+      "ml": {
+        "away": {
+          "fair": 0.7108,
+          "best": -285,
+          "book": "draftkings",
+          "prices": {
+            "betonlineag": -282,
+            "draftkings": -285,
+            "betrivers": -278,
+            "fanduel": -300,
+            "bovada": -290
+          }
+        },
+        "home": {
+          "fair": 0.2892,
+          "best": 235,
+          "book": "fanduel",
+          "prices": {
+            "betonlineag": 233,
+            "draftkings": 230,
+            "betrivers": 215,
+            "fanduel": 235,
+            "bovada": 240
+          }
+        }
+      },
+      "event": "UFC 335: Oliveira vs. Lopes",
+      "weight": "Bantamweight",
+      "order_from_top": 6,
+      "away_info": {
+        "record": "10-2-0"
+      },
+      "home_info": {
+        "record": "12-5-0"
+      }
+    },
+    {
+      "id": "1d680e1503d77447b8ab5d8513fb0af1",
+      "commence": "2026-12-13T01:15:00Z",
+      "date": "2026-12-12",
+      "away": "Chase Hooper",
+      "home": "Chris Padilla",
+      "n_books": 5,
+      "ml": {
+        "away": {
+          "fair": 0.3808,
+          "best": 152,
+          "book": "fanduel",
+          "prices": {
+            "betonlineag": 154,
+            "betrivers": 150,
+            "draftkings": 150,
+            "fanduel": 152,
+            "bovada": 153
+          }
+        },
+        "home": {
+          "fair": 0.6192,
+          "best": -180,
+          "book": "draftkings",
+          "prices": {
+            "betonlineag": -182,
+            "betrivers": -186,
+            "draftkings": -180,
+            "fanduel": -188,
+            "bovada": -177
+          }
+        }
+      },
+      "event": "UFC 335: Oliveira vs. Lopes",
+      "weight": "Lightweight",
+      "order_from_top": 7,
+      "away_info": {
+        "record": "17-5-1"
+      },
+      "home_info": {
+        "record": "18-6-1"
+      }
+    },
+    {
+      "id": "06e286cfdb55fd3f115ba89b2a412e66",
+      "commence": "2026-12-13T00:45:00Z",
+      "date": "2026-12-12",
+      "away": "Cody Haddon",
+      "home": "Chris Gutierrez",
+      "n_books": 5,
+      "ml": {
+        "away": {
+          "fair": 0.7508,
+          "best": -360,
+          "book": "draftkings",
+          "prices": {
+            "betonlineag": -355,
+            "betrivers": -335,
+            "draftkings": -360,
+            "fanduel": -385,
+            "bovada": -340
+          }
+        },
+        "home": {
+          "fair": 0.2492,
+          "best": 285,
+          "book": "fanduel",
+          "prices": {
+            "betonlineag": 287,
+            "betrivers": 255,
+            "draftkings": 285,
+            "fanduel": 285,
+            "bovada": 275
+          }
+        }
+      },
+      "event": "UFC 335: Oliveira vs. Lopes",
+      "weight": "Bantamweight",
+      "order_from_top": 8,
+      "away_info": {
+        "record": "9-1-0"
+      },
+      "home_info": {
+        "record": "22-7-2"
+      }
+    },
+    {
+      "id": "078207b68fc79de4be76268ba3a52de1",
+      "commence": "2026-12-13T00:15:00Z",
+      "date": "2026-12-12",
+      "away": "Junior Tafa",
+      "home": "Quentin Pasley",
+      "n_books": 5,
+      "ml": {
+        "away": {
+          "fair": 0.2559,
+          "best": 275,
+          "book": "draftkings",
+          "prices": {
+            "betonlineag": 291,
+            "draftkings": 275,
+            "fanduel": 270,
+            "bovada": 280,
+            "betrivers": 260
+          }
+        },
+        "home": {
+          "fair": 0.7441,
+          "best": -345,
+          "book": "draftkings",
+          "prices": {
+            "betonlineag": -360,
+            "draftkings": -345,
+            "fanduel": -355,
+            "bovada": -350,
+            "betrivers": -345
+          }
+        }
+      },
+      "event": "UFC 335: Oliveira vs. Lopes",
+      "weight": "Catch Weight",
+      "order_from_top": 9,
+      "away_info": {
+        "record": "7-6-0"
+      },
+      "home_info": {
+        "record": "4-0-0"
+      }
+    },
+    {
+      "id": "884c7fa27932aeb8562464d5f51207e7",
+      "commence": "2026-12-12T23:45:00Z",
+      "date": "2026-12-12",
+      "away": "Michelle Montague",
+      "home": "Jacqueline Cavalcanti",
+      "n_books": 5,
+      "ml": {
+        "away": {
+          "fair": 0.5924,
+          "best": -162,
+          "book": "draftkings",
+          "prices": {
+            "betonlineag": -155,
+            "draftkings": -162,
+            "fanduel": -164,
+            "bovada": -163,
+            "betrivers": -157
+          }
+        },
+        "home": {
+          "fair": 0.4076,
+          "best": 136,
+          "book": "draftkings",
+          "prices": {
+            "betonlineag": 135,
+            "draftkings": 136,
+            "fanduel": 134,
+            "bovada": 138,
+            "betrivers": 125
+          }
+        }
+      },
+      "event": "UFC 335: Oliveira vs. Lopes",
+      "weight": "W Bantamweight",
+      "order_from_top": 10,
+      "away_info": {
+        "record": "8-0-0"
+      },
+      "home_info": {
+        "record": "10-2-0"
+      }
+    },
+    {
+      "id": "6364e09c83206a0aba10818d109f83a0",
+      "commence": "2026-12-12T23:15:00Z",
+      "date": "2026-12-12",
+      "away": "John Yannis",
+      "home": "Malcolm Wellmaker",
+      "n_books": 5,
+      "ml": {
+        "away": {
+          "fair": 0.4076,
+          "best": 136,
+          "book": "draftkings",
+          "prices": {
+            "betonlineag": 140,
+            "betrivers": 130,
+            "fanduel": 134,
+            "bovada": 135,
+            "draftkings": 136
+          }
+        },
+        "home": {
+          "fair": 0.5924,
+          "best": -162,
+          "book": "draftkings",
+          "prices": {
+            "betonlineag": -165,
+            "betrivers": -162,
+            "fanduel": -164,
+            "bovada": -160,
+            "draftkings": -162
+          }
+        }
+      },
+      "event": "UFC 335: Oliveira vs. Lopes",
+      "weight": "Featherweight",
+      "order_from_top": 11,
+      "away_info": {
+        "record": "10-5-0"
+      },
+      "home_info": {
+        "record": "10-3-0"
+      }
+    },
+    {
+      "id": "e37dd907f456562bae2aedac2ca63470",
+      "commence": "2026-12-12T22:45:00Z",
+      "date": "2026-12-12",
+      "away": "Shanelle Dyer",
+      "home": "Angela Hill",
+      "n_books": 5,
+      "ml": {
+        "away": {
+          "fair": 0.7086,
+          "best": -270,
+          "book": "draftkings",
+          "prices": {
+            "betonlineag": -300,
+            "bovada": -280,
+            "betrivers": -265,
+            "fanduel": -300,
+            "draftkings": -270
+          }
+        },
+        "home": {
+          "fair": 0.2914,
+          "best": 235,
+          "book": "fanduel",
+          "prices": {
+            "betonlineag": 247,
+            "bovada": 230,
+            "betrivers": 205,
+            "fanduel": 235,
+            "draftkings": 220
+          }
+        }
+      },
+      "event": "UFC 335: Oliveira vs. Lopes",
+      "weight": "W Strawweight",
+      "order_from_top": 12,
+      "away_info": {
+        "record": "8-1-0"
+      },
+      "home_info": {
+        "record": "19-16-0"
+      }
+    },
+    {
+      "id": "2ec97c76610330b584459c0ae2a87b1f",
+      "commence": "2026-12-12T22:15:00Z",
+      "date": "2026-12-12",
+      "away": "Nilson Rojas",
+      "home": "Roque Conceicao",
+      "n_books": 5,
+      "ml": {
+        "away": {
+          "fair": 0.3477,
+          "best": 188,
+          "book": "fanduel",
+          "prices": {
+            "betonlineag": 177,
+            "draftkings": 180,
+            "fanduel": 188,
+            "bovada": 173,
+            "betrivers": 170
+          }
+        },
+        "home": {
+          "fair": 0.6523,
+          "best": -218,
+          "book": "draftkings",
+          "prices": {
+            "betonlineag": -210,
+            "draftkings": -218,
+            "fanduel": -225,
+            "bovada": -205,
+            "betrivers": -215
+          }
+        }
+      },
+      "event": "UFC 335: Oliveira vs. Lopes",
+      "weight": "Flyweight",
+      "order_from_top": 13,
+      "away_info": {
+        "record": "9-1-0"
+      },
+      "home_info": {
+        "record": "12-3-0"
+      }
+    }
+  ],
+  "notes": [],
+  "event": "UFC 335: Oliveira vs. Lopes"
+}
