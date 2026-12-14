@@ -1,0 +1,1187 @@
+{
+  "sport": "nba",
+  "date": "2026-12-14",
+  "fetched_at": "2026-12-14T14:15:45Z",
+  "credits_remaining": "485",
+  "my_books": [
+    "draftkings",
+    "fanduel"
+  ],
+  "events": [
+    {
+      "id": "a3ab4b705b9367f188a0e2d2d6f99258",
+      "commence": "2026-12-15T00:10:00Z",
+      "date": "2026-12-14",
+      "away": "Toronto Raptors",
+      "home": "Charlotte Hornets",
+      "n_books": 6,
+      "ml": {
+        "away": {
+          "fair": 0.5124,
+          "best": -112,
+          "book": "draftkings",
+          "prices": {
+            "fanduel": -120,
+            "draftkings": -112,
+            "betrivers": -120,
+            "betmgm": -115,
+            "mybookieag": -117,
+            "bovada": -110
+          }
+        },
+        "home": {
+          "fair": 0.4876,
+          "best": 102,
+          "book": "fanduel",
+          "prices": {
+            "fanduel": 102,
+            "draftkings": -105,
+            "betrivers": -103,
+            "betmgm": -105,
+            "mybookieag": -104,
+            "bovada": -110
+          }
+        }
+      },
+      "espn_id": "401910104",
+      "neutral": false,
+      "away_info": {
+        "record": "10-14",
+        "games": 24,
+        "b2b": true,
+        "diff": "+1.3",
+        "last10": "5-5",
+        "home_rec": "5-7",
+        "road_rec": "5-7",
+        "streak": "L1",
+        "injuries": [
+          {
+            "player": "Collin Murray-Boyles",
+            "status": "Out",
+            "updated": "2026-12-13T19:13",
+            "note": "Murray-Boyles (leg) won't play in Sunday's game against Oklahoma City, Clemente Almanza of USA Today reports."
+          },
+          {
+            "player": "Trayce Jackson-Davis",
+            "status": "Out",
+            "updated": "2026-12-07T15:38",
+            "note": "Jackson-Davis (ankle) will miss at least two weeks, Blake Murphy of Sportsnet.ca reports."
+          }
+        ]
+      },
+      "home_info": {
+        "record": "6-17",
+        "games": 23,
+        "b2b": false,
+        "diff": "-7.5",
+        "last10": "2-8",
+        "home_rec": "4-8",
+        "road_rec": "2-9",
+        "streak": "W1",
+        "injuries": [
+          {
+            "player": "Kon Knueppel",
+            "status": "Out",
+            "updated": "2026-12-10T22:44",
+            "note": "Knueppel (hamstring) remains without a timetable for a return, Owen O'Connor of SI.com reports."
+          }
+        ]
+      }
+    },
+    {
+      "id": "f4d948ed327d7ce30cc713731b47fee0",
+      "commence": "2026-12-15T00:10:00Z",
+      "date": "2026-12-14",
+      "away": "Brooklyn Nets",
+      "home": "Detroit Pistons",
+      "n_books": 9,
+      "ml": {
+        "away": {
+          "fair": 0.2651,
+          "best": 262,
+          "book": "draftkings",
+          "prices": {
+            "fanduel": 245,
+            "betrivers": 260,
+            "betonlineag": 263,
+            "draftkings": 262,
+            "lowvig": 267,
+            "betmgm": 250,
+            "mybookieag": 260,
+            "bovada": 260,
+            "betus": 265
+          }
+        },
+        "home": {
+          "fair": 0.7349,
+          "best": -300,
+          "book": "fanduel",
+          "prices": {
+            "fanduel": -300,
+            "betrivers": -335,
+            "betonlineag": -325,
+            "draftkings": -325,
+            "lowvig": -322,
+            "betmgm": -300,
+            "mybookieag": -340,
+            "bovada": -320,
+            "betus": -325
+          }
+        }
+      },
+      "espn_id": "401910105",
+      "neutral": false,
+      "away_info": {
+        "record": "8-16",
+        "games": 24,
+        "b2b": true,
+        "diff": "-5.8",
+        "last10": "5-5",
+        "home_rec": "2-8",
+        "road_rec": "6-8",
+        "streak": "L1",
+        "injuries": [
+          {
+            "player": "Grant Nelson",
+            "status": "Out",
+            "updated": "2026-12-12T21:49",
+            "note": "Nelson (ankle) has been ruled out for Sunday's game against Boston, C.J. Holmes of the New York Daily News reports."
+          },
+          {
+            "player": "Moritz Wagner",
+            "status": "Out",
+            "updated": "2026-12-09T21:34",
+            "note": "Wagner (knee) has been ruled out for Thursday's game against the Pelicans."
+          },
+          {
+            "player": "Nolan Traore",
+            "status": "Out",
+            "updated": "2026-11-23T15:22",
+            "note": "Traore will be re-evaluated in approximately 8-10 weeks due to a right hamstring strain, Michael Scotto of HoopsHype.com reports."
+          }
+        ]
+      },
+      "home_info": {
+        "record": "15-9",
+        "games": 24,
+        "b2b": true,
+        "diff": "+4.7",
+        "last10": "5-5",
+        "home_rec": "6-5",
+        "road_rec": "9-4",
+        "streak": "L1",
+        "injuries": [
+          {
+            "player": "Paul Reed",
+            "status": "Out",
+            "updated": "2026-12-12T21:43",
+            "note": "Reed (ankle) has been ruled out for Sunday's game against the Pacers."
+          },
+          {
+            "player": "Javonte Green",
+            "status": "Out",
+            "updated": "2026-12-12T21:42",
+            "note": "Green (groin) is out for Sunday's game in Indiana."
+          },
+          {
+            "player": "Jalen Duren",
+            "status": "Out",
+            "updated": "2026-12-12T21:40",
+            "note": "Duren (ankle) won't play Sunday against the Pacers."
+          },
+          {
+            "player": "Cade Cunningham",
+            "status": "Out",
+            "updated": "2026-12-10T20:24",
+            "note": "Cunningham (knee) will miss at least two more weeks, per Shams Charania of ESPN."
+          },
+          {
+            "player": "Taurean Prince",
+            "status": "Out",
+            "updated": "2026-11-24T18:33",
+            "note": "Prince underwent arthroscopic right knee surgery Nov. 18 and will be re-evaluated in four weeks, Eric Vincent of ClutchPoints.com reports."
+          }
+        ]
+      }
+    },
+    {
+      "id": "8c46b2e825f00219fbdec92b9216d252",
+      "commence": "2026-12-15T00:10:00Z",
+      "date": "2026-12-14",
+      "away": "Philadelphia 76ers",
+      "home": "Orlando Magic",
+      "n_books": 9,
+      "ml": {
+        "away": {
+          "fair": 0.5331,
+          "best": -126,
+          "book": "fanduel",
+          "prices": {
+            "fanduel": -126,
+            "draftkings": -128,
+            "betrivers": -141,
+            "lowvig": -123,
+            "betonlineag": -125,
+            "betmgm": -125,
+            "bovada": -130,
+            "mybookieag": -124,
+            "betus": -125
+          }
+        },
+        "home": {
+          "fair": 0.4669,
+          "best": 108,
+          "book": "fanduel",
+          "prices": {
+            "fanduel": 108,
+            "draftkings": 108,
+            "betrivers": 118,
+            "lowvig": 107,
+            "betonlineag": 105,
+            "betmgm": 105,
+            "bovada": 110,
+            "mybookieag": 102,
+            "betus": 105
+          }
+        }
+      },
+      "espn_id": "401910106",
+      "neutral": false,
+      "away_info": {
+        "record": "18-8",
+        "games": 26,
+        "b2b": false,
+        "diff": "+0.2",
+        "last10": "5-5",
+        "home_rec": "10-5",
+        "road_rec": "8-3",
+        "streak": "L3",
+        "injuries": [
+          {
+            "player": "Dominick Barlow",
+            "status": "Day-To-Day",
+            "updated": "2026-12-13T22:16",
+            "note": "Barlow (knee) is listed as probable for Monday's game against the Magic."
+          },
+          {
+            "player": "Jaylen Brown",
+            "status": "Out",
+            "updated": "2026-12-13T22:14",
+            "note": "Brown (hamstring) is listed as out for Monday's game versus Orlando."
+          },
+          {
+            "player": "Dean Wade",
+            "status": "Out",
+            "updated": "2026-12-13T22:13",
+            "note": "Wade (hamstring) won't play in Monday's game against Orlando."
+          },
+          {
+            "player": "Ariel Hukporti",
+            "status": "Out",
+            "updated": "2026-10-06T19:17",
+            "note": "Hukporti has sustained a season-ending ruptured right Achilles tendon, per Shams Charania of ESPN."
+          }
+        ]
+      },
+      "home_info": {
+        "record": "12-11",
+        "games": 23,
+        "b2b": false,
+        "diff": "-0.8",
+        "last10": "6-4",
+        "home_rec": "1-7",
+        "road_rec": "11-4",
+        "streak": "W1",
+        "injuries": [
+          {
+            "player": "Franz Wagner",
+            "status": "Out",
+            "updated": "2026-12-13T21:38",
+            "note": "Wagner (ankle) will be re-evaluated in seven to 10 days after an MRI revealed no major injury, Shams Charania of ESPN reports."
+          },
+          {
+            "player": "Izaiyah Nelson",
+            "status": "Out",
+            "updated": "2026-12-11T04:48",
+            "note": "Nelson recently underwent a second surgery on his left ankle and is without a timetable for a return, Jason Beede of the Orlando Sentinel reports."
+          },
+          {
+            "player": "Noah Penda",
+            "status": "Out",
+            "updated": "2026-12-05T17:15",
+            "note": "Penda (hamstring) has been ruled out for Sunday's game at Cleveland."
+          },
+          {
+            "player": "Jonathan Isaac",
+            "status": "Out",
+            "updated": "2026-12-05T17:14",
+            "note": "Isaac (knee) has been ruled out for Sunday's game against the Cavaliers."
+          },
+          {
+            "player": "Paolo Banchero",
+            "status": "Out",
+            "updated": "2026-12-04T17:10",
+            "note": "Banchero (ankle) is \"progressing well\" in his recovery and has done some on-court work, though head coach Sean Sweeney said Friday that he's still without a tim"
+          }
+        ]
+      }
+    },
+    {
+      "id": "d046e964a12354295244efb4fedeff55",
+      "commence": "2026-12-15T00:40:00Z",
+      "date": "2026-12-14",
+      "away": "Washington Wizards",
+      "home": "Boston Celtics",
+      "n_books": 9,
+      "ml": {
+        "away": {
+          "fair": 0.2319,
+          "best": 309,
+          "book": "draftkings",
+          "prices": {
+            "fanduel": 295,
+            "draftkings": 309,
+            "betrivers": 340,
+            "betmgm": 300,
+            "lowvig": 321,
+            "betonlineag": 316,
+            "mybookieag": 310,
+            "bovada": 330,
+            "betus": 305
+          }
+        },
+        "home": {
+          "fair": 0.7681,
+          "best": -370,
+          "book": "fanduel",
+          "prices": {
+            "fanduel": -370,
+            "draftkings": -392,
+            "betrivers": -455,
+            "betmgm": -375,
+            "lowvig": -395,
+            "betonlineag": -400,
+            "mybookieag": -420,
+            "bovada": -440,
+            "betus": -380
+          }
+        }
+      },
+      "espn_id": "401910107",
+      "neutral": false,
+      "away_info": {
+        "record": "9-16",
+        "games": 25,
+        "b2b": false,
+        "diff": "-6.0",
+        "last10": "5-5",
+        "home_rec": "4-8",
+        "road_rec": "5-8",
+        "streak": "L1",
+        "injuries": [
+          {
+            "player": "Kyshawn George",
+            "status": "Day-To-Day",
+            "updated": "2026-12-13T21:58",
+            "note": "George (wrist) is listed as questionable for Monday's game against the Celtics."
+          },
+          {
+            "player": "Tristan Vukcevic",
+            "status": "Out",
+            "updated": "2026-12-02T20:48",
+            "note": "Vukcevic (hip) has been ruled out for Thursday's game at Miami."
+          },
+          {
+            "player": "Justin Champagnie",
+            "status": "Out",
+            "updated": "2026-10-28T18:38",
+            "note": "Champagnie (foot) is expected to miss several months, per Josh Robbins of The Athletic."
+          },
+          {
+            "player": "Jamir Watkins",
+            "status": "Out",
+            "updated": "2026-07-30T20:11",
+            "note": "The Wizards announced Thursday that Watkins has undergone surgery for a torn ACL."
+          }
+        ]
+      },
+      "home_info": {
+        "record": "17-8",
+        "games": 25,
+        "b2b": true,
+        "diff": "+8.6",
+        "last10": "6-4",
+        "home_rec": "7-2",
+        "road_rec": "10-6",
+        "streak": "W5",
+        "injuries": [
+          {
+            "player": "Neemias Queta",
+            "status": "Out",
+            "updated": "2026-12-13T18:58",
+            "note": "Queta (rest) is listed as out for Sunday's game versus the Nets."
+          },
+          {
+            "player": "Paul George",
+            "status": "Out",
+            "updated": "2026-12-13T18:54",
+            "note": "George (rest) is listed as out for Sunday's game versus the Nets."
+          },
+          {
+            "player": "Payton Pritchard",
+            "status": "Out",
+            "updated": "2026-12-13T15:25",
+            "note": "Pritchard (personal) is listed as out for Sunday's game versus Brooklyn."
+          }
+        ]
+      }
+    },
+    {
+      "id": "c4840ea749393e514e5c22fa27b3ee75",
+      "commence": "2026-12-15T01:10:00Z",
+      "date": "2026-12-14",
+      "away": "Miami Heat",
+      "home": "Chicago Bulls",
+      "n_books": 9,
+      "ml": {
+        "away": {
+          "fair": 0.7237,
+          "best": -300,
+          "book": "draftkings",
+          "prices": {
+            "fanduel": -310,
+            "draftkings": -300,
+            "betrivers": -278,
+            "betmgm": -300,
+            "lowvig": -297,
+            "betonlineag": -300,
+            "mybookieag": -319,
+            "bovada": -310,
+            "betus": -300
+          }
+        },
+        "home": {
+          "fair": 0.2763,
+          "best": 250,
+          "book": "fanduel",
+          "prices": {
+            "fanduel": 250,
+            "draftkings": 243,
+            "betrivers": 220,
+            "betmgm": 250,
+            "lowvig": 248,
+            "betonlineag": 245,
+            "mybookieag": 244,
+            "bovada": 255,
+            "betus": 250
+          }
+        }
+      },
+      "espn_id": "401910108",
+      "neutral": false,
+      "away_info": {
+        "record": "16-8",
+        "games": 24,
+        "b2b": false,
+        "diff": "+2.5",
+        "last10": "8-2",
+        "home_rec": "10-3",
+        "road_rec": "6-5",
+        "streak": "W2",
+        "injuries": [
+          {
+            "player": "Pelle Larsson",
+            "status": "Day-To-Day",
+            "updated": "2026-12-13T22:14",
+            "note": "Larsson (ankle) is questionable for Monday's game against the Bulls."
+          }
+        ]
+      },
+      "home_info": {
+        "record": "10-14",
+        "games": 24,
+        "b2b": true,
+        "diff": "-5.4",
+        "last10": "6-4",
+        "home_rec": "5-8",
+        "road_rec": "5-6",
+        "streak": "W2",
+        "injuries": [
+          {
+            "player": "Leonard Miller",
+            "status": "Out",
+            "updated": "2026-12-13T18:07",
+            "note": "Miller (illness) is listed as out for Sunday's game versus Houston."
+          },
+          {
+            "player": "Norman Powell",
+            "status": "Out",
+            "updated": "2026-12-12T20:37",
+            "note": "Powell (hamstring management) is out for Sunday's game against the Rockets."
+          },
+          {
+            "player": "Caleb Wilson",
+            "status": "Out",
+            "updated": "2026-12-10T16:41",
+            "note": "Wilson (hand) has been dribbling, shooting and doing conditioning work for over a week, though he has yet to be cleared for contact or practice, K.C. Johnson of"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c1a10c3775ac149135effcb2e95d48e8",
+      "commence": "2026-12-15T01:10:00Z",
+      "date": "2026-12-14",
+      "away": "Milwaukee Bucks",
+      "home": "Dallas Mavericks",
+      "n_books": 9,
+      "ml": {
+        "away": {
+          "fair": 0.2936,
+          "best": 228,
+          "book": "draftkings",
+          "prices": {
+            "fanduel": 220,
+            "draftkings": 228,
+            "betrivers": 230,
+            "betmgm": 225,
+            "lowvig": 229,
+            "betonlineag": 226,
+            "mybookieag": 220,
+            "bovada": 240,
+            "betus": 230
+          }
+        },
+        "home": {
+          "fair": 0.7064,
+          "best": -270,
+          "book": "fanduel",
+          "prices": {
+            "fanduel": -270,
+            "draftkings": -279,
+            "betrivers": -286,
+            "betmgm": -275,
+            "lowvig": -272,
+            "betonlineag": -275,
+            "mybookieag": -280,
+            "bovada": -290,
+            "betus": -275
+          }
+        }
+      },
+      "espn_id": "401910109",
+      "neutral": false,
+      "away_info": {
+        "record": "5-21",
+        "games": 26,
+        "b2b": false,
+        "diff": "-10.5",
+        "last10": "4-6",
+        "home_rec": "4-10",
+        "road_rec": "1-11",
+        "streak": "L3",
+        "injuries": [
+          {
+            "player": "Gary Trent Jr.",
+            "status": "Day-To-Day",
+            "updated": "2026-12-13T23:33",
+            "note": "Trent (groin) is listed as probable for Monday's game against the Mavericks."
+          },
+          {
+            "player": "Kyle Kuzma",
+            "status": "Day-To-Day",
+            "updated": "2026-12-13T23:30",
+            "note": "Kuzma (groin) is listed as questionable for Monday's game against the Mavericks."
+          },
+          {
+            "player": "Myles Turner",
+            "status": "Out",
+            "updated": "2026-11-30T19:18",
+            "note": "The Bucks announced Monday that Turner sustained a sprained right MCL sprain according to Marc J. Spears of ESPN.com during Saturday's 119-111 win over Oklahoma"
+          }
+        ]
+      },
+      "home_info": {
+        "record": "13-10",
+        "games": 23,
+        "b2b": false,
+        "diff": "+0.7",
+        "last10": "6-4",
+        "home_rec": "8-5",
+        "road_rec": "5-5",
+        "streak": "W1",
+        "injuries": [
+          {
+            "player": "Kyrie Irving",
+            "status": "Day-To-Day",
+            "updated": "2026-12-13T23:28",
+            "note": "Irving (thumb) is doubtful for Monday's game against the Bucks."
+          },
+          {
+            "player": "Moussa Cisse",
+            "status": "Day-To-Day",
+            "updated": "2026-12-13T23:25",
+            "note": "Cisse (shoulder) is questionable to play in Monday's game against the Bucks."
+          },
+          {
+            "player": "Sergio de Larrea",
+            "status": "Out",
+            "updated": "2026-12-13T23:22",
+            "note": "De Larrea (knee) has been ruled out for Monday's game against the Bucks."
+          },
+          {
+            "player": "Jett Howard",
+            "status": "Day-To-Day",
+            "updated": "2026-12-13T16:32",
+            "note": "Howard (calf) is available for Saturday's game against the Spurs."
+          },
+          {
+            "player": "Dereck Lively II",
+            "status": "Out",
+            "updated": "2026-12-07T15:11",
+            "note": "Lively (foot) has progressed to non-contact work in team practices and will be re-evaluated in approximately two weeks."
+          },
+          {
+            "player": "Tarik Biberovic",
+            "status": "Out",
+            "updated": "2026-12-01T23:22",
+            "note": "Biberovic (heel) will remain on the inactive list for Wednesday's game against the Magic."
+          }
+        ]
+      }
+    },
+    {
+      "id": "288428111619a0d62ffbfe45224bf9f9",
+      "commence": "2026-12-15T01:10:00Z",
+      "date": "2026-12-14",
+      "away": "Golden State Warriors",
+      "home": "Memphis Grizzlies",
+      "n_books": 9,
+      "ml": {
+        "away": {
+          "fair": 0.5217,
+          "best": -117,
+          "book": "draftkings",
+          "prices": {
+            "fanduel": -118,
+            "draftkings": -117,
+            "betonlineag": -120,
+            "lowvig": -118,
+            "betmgm": -118,
+            "betrivers": -118,
+            "bovada": -120,
+            "mybookieag": -122,
+            "betus": -120
+          }
+        },
+        "home": {
+          "fair": 0.4783,
+          "best": 100,
+          "book": "fanduel",
+          "prices": {
+            "fanduel": 100,
+            "draftkings": -101,
+            "betonlineag": 100,
+            "lowvig": 102,
+            "betmgm": -102,
+            "betrivers": -104,
+            "bovada": 100,
+            "mybookieag": 100,
+            "betus": 100
+          }
+        }
+      },
+      "espn_id": "401910110",
+      "neutral": false,
+      "away_info": {
+        "record": "14-10",
+        "games": 24,
+        "b2b": false,
+        "diff": "+0.7",
+        "last10": "6-4",
+        "home_rec": "10-2",
+        "road_rec": "4-8",
+        "streak": "W3",
+        "injuries": [
+          {
+            "player": "Gary Payton II",
+            "status": "Day-To-Day",
+            "updated": "2026-12-13T22:35",
+            "note": "Payton is questionable for Monday's game against the Grizzlies due to left knee swelling."
+          },
+          {
+            "player": "Draymond Green",
+            "status": "Day-To-Day",
+            "updated": "2026-12-13T22:26",
+            "note": "Green (shoulder) is listed as questionable for Monday's game against the Grizzlies."
+          },
+          {
+            "player": "Moses Moody",
+            "status": "Out",
+            "updated": "2026-12-11T01:09",
+            "note": "Moody (knee) participated in parts of Wednesday's practice and will continue to increase his on-court workload during practice in the coming weeks."
+          },
+          {
+            "player": "Jimmy Butler III",
+            "status": "Out",
+            "updated": "2026-12-11T01:02",
+            "note": "Butler (knee) has been gradually increasing the intensity of his on-court workouts and could be cleared for certain periods of team practice within the next few"
+          },
+          {
+            "player": "Kristaps Porzingis",
+            "status": "Out",
+            "updated": "2026-11-06T21:26",
+            "note": "Porzingis announced on his social media that he's stepping away from basketball."
+          }
+        ]
+      },
+      "home_info": {
+        "record": "17-9",
+        "games": 26,
+        "b2b": false,
+        "diff": "+7.3",
+        "last10": "5-5",
+        "home_rec": "6-6",
+        "road_rec": "11-3",
+        "streak": "W1",
+        "injuries": [
+          {
+            "player": "Ty Jerome",
+            "status": "Out",
+            "updated": "2026-12-10T19:22",
+            "note": "Jerome will miss at least three weeks due to a moderate right hamstring strain, NBA reporter Marc Stein reports."
+          },
+          {
+            "player": "Cameron Boozer",
+            "status": "Out",
+            "updated": "2026-11-23T23:07",
+            "note": "Boozer (ankle) will be re-evaluated in four weeks, Brett Siegel of ClutchPoints.com reports."
+          },
+          {
+            "player": "GG Jackson",
+            "status": "Out",
+            "updated": "2026-11-17T23:18",
+            "note": "Jackson underwent a procedure Wednesday to repair a broken fifth metatarsal in his left foot. He is expected to recover fully and will be re-evaluated in approx"
+          },
+          {
+            "player": "Richie Saunders",
+            "status": "Out",
+            "updated": "2026-11-07T17:24",
+            "note": "Saunders signed a two-way contract with the Grizzlies on Saturday, Shams Charania of ESPN reports."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ed41f375a2f17a48806f9238016f5ff9",
+      "commence": "2026-12-15T01:40:00Z",
+      "date": "2026-12-14",
+      "away": "New York Knicks",
+      "home": "Houston Rockets",
+      "n_books": 9,
+      "ml": {
+        "away": {
+          "fair": 0.3831,
+          "best": 150,
+          "book": "draftkings",
+          "prices": {
+            "fanduel": 148,
+            "draftkings": 150,
+            "betonlineag": 153,
+            "lowvig": 154,
+            "betrivers": 160,
+            "betmgm": 150,
+            "mybookieag": 147,
+            "bovada": 155,
+            "betus": 150
+          }
+        },
+        "home": {
+          "fair": 0.6169,
+          "best": -178,
+          "book": "fanduel",
+          "prices": {
+            "fanduel": -178,
+            "draftkings": -179,
+            "betonlineag": -175,
+            "lowvig": -175,
+            "betrivers": -195,
+            "betmgm": -185,
+            "mybookieag": -182,
+            "bovada": -180,
+            "betus": -175
+          }
+        }
+      },
+      "espn_id": "401910111",
+      "neutral": false,
+      "away_info": {
+        "record": "13-12",
+        "games": 25,
+        "b2b": false,
+        "diff": "+3.0",
+        "last10": "4-6",
+        "home_rec": "7-6",
+        "road_rec": "6-6",
+        "streak": "L1",
+        "injuries": [
+          {
+            "player": "Jalen Brunson",
+            "status": "Day-To-Day",
+            "updated": "2026-12-14T02:54",
+            "note": "Brunson is questionable for Monday's game against the Rockets due to left wrist soreness."
+          },
+          {
+            "player": "Miles McBride",
+            "status": "Out",
+            "updated": "2026-12-11T21:58",
+            "note": "McBride (groin) is out for Saturday's game against Miami, Stefan Bondy of The New York Post reports."
+          },
+          {
+            "player": "Jordan Clarkson",
+            "status": "Out",
+            "updated": "2026-12-11T21:56",
+            "note": "Clarkson (foot) is out for Saturday's game against Miami, Stefan Bondy of The New York Post reports."
+          }
+        ]
+      },
+      "home_info": {
+        "record": "19-6",
+        "games": 25,
+        "b2b": true,
+        "diff": "+8.8",
+        "last10": "8-2",
+        "home_rec": "13-1",
+        "road_rec": "6-5",
+        "streak": "L1",
+        "injuries": []
+      }
+    },
+    {
+      "id": "18b48d840f42cf5c005542fcfa5aa5d3",
+      "commence": "2026-12-15T02:10:00Z",
+      "date": "2026-12-14",
+      "away": "Atlanta Hawks",
+      "home": "Phoenix Suns",
+      "n_books": 9,
+      "ml": {
+        "away": {
+          "fair": 0.4712,
+          "best": 108,
+          "book": "fanduel",
+          "prices": {
+            "fanduel": 108,
+            "draftkings": 105,
+            "betrivers": 102,
+            "betmgm": 105,
+            "lowvig": 102,
+            "betonlineag": 100,
+            "mybookieag": 102,
+            "bovada": 115,
+            "betus": 100
+          }
+        },
+        "home": {
+          "fair": 0.5288,
+          "best": -124,
+          "book": "draftkings",
+          "prices": {
+            "fanduel": -126,
+            "draftkings": -124,
+            "betrivers": -125,
+            "betmgm": -125,
+            "lowvig": -118,
+            "betonlineag": -120,
+            "mybookieag": -125,
+            "bovada": -135,
+            "betus": -120
+          }
+        }
+      },
+      "espn_id": "401910112",
+      "neutral": false,
+      "away_info": {
+        "record": "15-9",
+        "games": 24,
+        "b2b": false,
+        "diff": "+2.8",
+        "last10": "7-3",
+        "home_rec": "6-5",
+        "road_rec": "9-4",
+        "streak": "W1",
+        "injuries": [
+          {
+            "player": "Luguentz Dort",
+            "status": "Out",
+            "updated": "2026-12-14T00:11",
+            "note": "Dort (shoulder) is listed as questionable for Monday's game against the Suns."
+          },
+          {
+            "player": "Jalen Johnson",
+            "status": "Out",
+            "updated": "2026-12-14T00:06",
+            "note": "Johnson (ankle) won't play in Monday's game against the Suns."
+          },
+          {
+            "player": "Mouhamed Gueye",
+            "status": "Out",
+            "updated": "2026-12-11T20:12",
+            "note": "Gueye (foot) is continuing to progress in his on-court activities and will be re-evaluated in approximately three-to-four weeks, Kevin Chouinard of the Hawks' o"
+          },
+          {
+            "player": "Asa Newell",
+            "status": "Out",
+            "updated": "2026-11-17T21:16",
+            "note": "Newell underwent surgery Tuesday for a plantar plate tear in his left great toe, and he will be re-evaluated in approximately four months, Brad Rowland of the L"
+          },
+          {
+            "player": "CJ McCollum",
+            "status": "Out",
+            "updated": "2026-11-17T21:08",
+            "note": "McCollum (calf) will miss at least four weeks, per Brad Rowland of the Locked On Podcast Network."
+          },
+          {
+            "player": "Henri Veesaar",
+            "status": "Out",
+            "updated": "2026-09-21T19:50",
+            "note": "Veesaar was diagnosed with a torn right ACL and is expected to miss the 2026-27 season, the Hawks announced Monday."
+          }
+        ]
+      },
+      "home_info": {
+        "record": "10-14",
+        "games": 24,
+        "b2b": false,
+        "diff": "-2.8",
+        "last10": "3-7",
+        "home_rec": "6-8",
+        "road_rec": "4-6",
+        "streak": "L3",
+        "injuries": [
+          {
+            "player": "Luke Kennard",
+            "status": "Out",
+            "updated": "2026-12-14T14:00",
+            "note": "Kennard (back) has been ruled out for Monday's game against the Hawks, Duane Rankin of The Arizona Republic reports."
+          },
+          {
+            "player": "Khaman Maluach",
+            "status": "Day-To-Day",
+            "updated": "2026-12-14T00:43",
+            "note": "Maluach (ankle) is listed as questionable for Monday's game against Atlanta, Duane Rankin of The Arizona Republic reports."
+          },
+          {
+            "player": "Mark Williams",
+            "status": "Out",
+            "updated": "2026-09-11T16:03",
+            "note": "Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will miss an extended period of time, Shams Charania of ESPN reports."
+          }
+        ]
+      }
+    },
+    {
+      "id": "522e09623b9c203304b3d3d82d727fd4",
+      "commence": "2026-12-15T02:10:00Z",
+      "date": "2026-12-14",
+      "away": "Minnesota Timberwolves",
+      "home": "Utah Jazz",
+      "n_books": 9,
+      "ml": {
+        "away": {
+          "fair": 0.6366,
+          "best": -195,
+          "book": "draftkings",
+          "prices": {
+            "draftkings": -195,
+            "betonlineag": -195,
+            "lowvig": -195,
+            "betmgm": -200,
+            "mybookieag": -196,
+            "fanduel": -196,
+            "bovada": -195,
+            "betus": -195,
+            "betrivers": -215
+          }
+        },
+        "home": {
+          "fair": 0.3634,
+          "best": 164,
+          "book": "fanduel",
+          "prices": {
+            "draftkings": 163,
+            "betonlineag": 170,
+            "lowvig": 171,
+            "betmgm": 160,
+            "mybookieag": 158,
+            "fanduel": 164,
+            "bovada": 165,
+            "betus": 167,
+            "betrivers": 170
+          }
+        }
+      },
+      "espn_id": "401910113",
+      "neutral": false,
+      "away_info": {
+        "record": "19-7",
+        "games": 26,
+        "b2b": false,
+        "diff": "+8.9",
+        "last10": "8-2",
+        "home_rec": "10-4",
+        "road_rec": "9-3",
+        "streak": "W1",
+        "injuries": [
+          {
+            "player": "Terrence Shannon Jr.",
+            "status": "Day-To-Day",
+            "updated": "2026-12-13T23:58",
+            "note": "Shannon (wrist) is listed as questionable for Monday's game against the Jazz."
+          },
+          {
+            "player": "Joan Beringer",
+            "status": "Day-To-Day",
+            "updated": "2026-12-13T23:57",
+            "note": "Beringer (knee) is questionable for Monday's game against the Jazz."
+          },
+          {
+            "player": "LaMelo Ball",
+            "status": "Out",
+            "updated": "2026-12-13T23:55",
+            "note": "Ball (ankle) is questionable for Monday's game against the Jazz."
+          },
+          {
+            "player": "Jaylen Clark",
+            "status": "Out",
+            "updated": "2026-12-13T23:54",
+            "note": "Clark (hamstring) is listed as questionable for Monday's game against the Jazz."
+          },
+          {
+            "player": "Donte DiVincenzo",
+            "status": "Out",
+            "updated": "2026-12-07T20:00",
+            "note": "DiVincenzo (Achilles) was recalled from the G League's Iowa Wolves by Minnesota on Monday."
+          },
+          {
+            "player": "Anthony Edwards",
+            "status": "Out",
+            "updated": "2026-10-29T18:33",
+            "note": "Edwards underwent a successful arthroscopic procedure on his right knee Thursday, the Timberwolves announced."
+          }
+        ]
+      },
+      "home_info": {
+        "record": "7-19",
+        "games": 26,
+        "b2b": false,
+        "diff": "-5.4",
+        "last10": "4-6",
+        "home_rec": "3-11",
+        "road_rec": "4-8",
+        "streak": "L1",
+        "injuries": [
+          {
+            "player": "Jaren Jackson Jr.",
+            "status": "Out",
+            "updated": "2026-12-14T00:08",
+            "note": "Jackson (knee) has been upgraded to questionable ahead of Monday's game against the Timberwolves."
+          },
+          {
+            "player": "Josh Green",
+            "status": "Out",
+            "updated": "2026-12-05T21:34",
+            "note": "Green's sprained right ankle is scheduled for re-evaluation in roughly 10 days, Eric Spyropoulos of the Jazz's official site reports."
+          }
+        ]
+      }
+    },
+    {
+      "id": "d14b3874b13c4a8222d11b881936eb0f",
+      "commence": "2026-12-15T03:10:00Z",
+      "date": "2026-12-14",
+      "away": "New Orleans Pelicans",
+      "home": "Los Angeles Lakers",
+      "n_books": 9,
+      "ml": {
+        "away": {
+          "fair": 0.3,
+          "best": 225,
+          "book": "fanduel",
+          "prices": {
+            "fanduel": 225,
+            "draftkings": 217,
+            "lowvig": 222,
+            "betonlineag": 219,
+            "betrivers": 215,
+            "mybookieag": 210,
+            "betmgm": 220,
+            "bovada": 220,
+            "betus": 223
+          }
+        },
+        "home": {
+          "fair": 0.7,
+          "best": -265,
+          "book": "draftkings",
+          "prices": {
+            "fanduel": -275,
+            "draftkings": -265,
+            "lowvig": -263,
+            "betonlineag": -265,
+            "betrivers": -275,
+            "mybookieag": -265,
+            "betmgm": -275,
+            "bovada": -270,
+            "betus": -265
+          }
+        }
+      },
+      "espn_id": "401910114",
+      "neutral": false,
+      "away_info": {
+        "record": "8-18",
+        "games": 26,
+        "b2b": true,
+        "diff": "-5.6",
+        "last10": "3-7",
+        "home_rec": "4-10",
+        "road_rec": "4-8",
+        "streak": "W1",
+        "injuries": [
+          {
+            "player": "Bennedict Mathurin",
+            "status": "Out",
+            "updated": "2026-12-14T01:08",
+            "note": "Mathurin (foot) is out for Sunday's game against the Kings."
+          },
+          {
+            "player": "Karlo Matkovic",
+            "status": "Out",
+            "updated": "2026-12-14T01:07",
+            "note": "Matkovic (Achilles) has been ruled out for Sunday's game against the Kings."
+          }
+        ]
+      },
+      "home_info": {
+        "record": "18-6",
+        "games": 24,
+        "b2b": false,
+        "diff": "+5.4",
+        "last10": "6-4",
+        "home_rec": "8-3",
+        "road_rec": "10-3",
+        "streak": "L1",
+        "injuries": [
+          {
+            "player": "Luka Doncic",
+            "status": "Out",
+            "updated": "2026-12-14T01:05",
+            "note": "Doncic (calf) is out for Monday's game against the Pelicans."
+          }
+        ]
+      }
+    }
+  ],
+  "notes": [],
+  "season_type": 2
+}
