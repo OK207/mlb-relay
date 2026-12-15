@@ -1,0 +1,222 @@
+{
+  "sport": "nba",
+  "date": "2026-12-15",
+  "fetched_at": "2026-12-15T14:15:39Z",
+  "credits_remaining": "484",
+  "my_books": [
+    "draftkings",
+    "fanduel"
+  ],
+  "events": [
+    {
+      "id": "e57194a2289b9f9bbc6466242a468a0b",
+      "commence": "2026-12-16T01:11:00Z",
+      "date": "2026-12-15",
+      "away": "San Antonio Spurs",
+      "home": "Cleveland Cavaliers",
+      "n_books": 9,
+      "ml": {
+        "away": {
+          "fair": 0.6341,
+          "best": -194,
+          "book": "fanduel",
+          "prices": {
+            "fanduel": -194,
+            "mybookieag": -190,
+            "betrivers": -200,
+            "draftkings": -194,
+            "betonlineag": -190,
+            "lowvig": -190,
+            "betus": -190,
+            "betmgm": -200,
+            "bovada": -195
+          }
+        },
+        "home": {
+          "fair": 0.3659,
+          "best": 162,
+          "book": "fanduel",
+          "prices": {
+            "fanduel": 162,
+            "mybookieag": 153,
+            "betrivers": 165,
+            "draftkings": 162,
+            "betonlineag": 165,
+            "lowvig": 166,
+            "betus": 163,
+            "betmgm": 160,
+            "bovada": 165
+          }
+        }
+      },
+      "espn_id": "401910115",
+      "neutral": false,
+      "away_info": {
+        "record": "21-5",
+        "games": 26,
+        "b2b": false,
+        "diff": "+10.5",
+        "last10": "8-2",
+        "home_rec": "11-3",
+        "road_rec": "10-2",
+        "streak": "W4",
+        "injuries": [
+          {
+            "player": "Dylan Harper",
+            "status": "Day-To-Day",
+            "updated": "2026-12-14T22:32",
+            "note": "Harper (ankle) is questionable for Tuesday's game versus Cleveland, Jared Weiss of The Athletic reports."
+          },
+          {
+            "player": "Luke Kornet",
+            "status": "Out",
+            "updated": "2026-12-14T22:28",
+            "note": "Kornet (personal) has been ruled out for Tuesday's game against the Cavaliers, Matt Guzman of SI.com reports."
+          },
+          {
+            "player": "Jayden Quaintance",
+            "status": "Out",
+            "updated": "2026-12-14T22:27",
+            "note": "Quaintance (knee) has been ruled out for Tuesday's game against the Cavaliers, Matt Guzman of SI.com reports."
+          },
+          {
+            "player": "De'Aaron Fox",
+            "status": "Out",
+            "updated": "2026-12-14T17:28",
+            "note": "Fox is expected to miss several weeks due to a right hamstring strain, Shams Charania of ESPN reports."
+          },
+          {
+            "player": "Keldon Johnson",
+            "status": "Out",
+            "updated": "2026-12-10T16:22",
+            "note": "Johnson will miss at least a few weeks due to a right hamstring strain, Shams Charania of ESPN reports."
+          }
+        ]
+      },
+      "home_info": {
+        "record": "10-15",
+        "games": 25,
+        "b2b": false,
+        "diff": "-3.0",
+        "last10": "2-8",
+        "home_rec": "7-7",
+        "road_rec": "3-8",
+        "streak": "L3",
+        "injuries": [
+          {
+            "player": "Nae'Qwan Tomlin",
+            "status": "Out",
+            "updated": "2026-12-14T22:05",
+            "note": "Tomlin (back) has been ruled out for Tuesday's game against the Spurs."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bade1318616ed803656414ff90a37fb5",
+      "commence": "2026-12-16T04:10:00Z",
+      "date": "2026-12-15",
+      "away": "Denver Nuggets",
+      "home": "Portland Trail Blazers",
+      "n_books": 9,
+      "ml": {
+        "away": {
+          "fair": 0.5325,
+          "best": -124,
+          "book": "draftkings",
+          "prices": {
+            "draftkings": -124,
+            "lowvig": -123,
+            "betonlineag": -125,
+            "bovada": -125,
+            "betrivers": -130,
+            "betmgm": -125,
+            "betus": -125,
+            "fanduel": -126,
+            "mybookieag": -123
+          }
+        },
+        "home": {
+          "fair": 0.4675,
+          "best": 108,
+          "book": "fanduel",
+          "prices": {
+            "draftkings": 105,
+            "lowvig": 107,
+            "betonlineag": 105,
+            "bovada": 105,
+            "betrivers": 107,
+            "betmgm": 105,
+            "betus": 105,
+            "fanduel": 108,
+            "mybookieag": 100
+          }
+        }
+      },
+      "espn_id": "401910116",
+      "neutral": false,
+      "away_info": {
+        "record": "13-10",
+        "games": 23,
+        "b2b": false,
+        "diff": "-0.8",
+        "last10": "5-5",
+        "home_rec": "5-4",
+        "road_rec": "7-6",
+        "streak": "W1",
+        "injuries": [
+          {
+            "player": "Spencer Jones",
+            "status": "Out",
+            "updated": "2026-12-02T22:45",
+            "note": "Jones (thumb) is scheduled to visit a specialist next week, per Vic Lombardi of Altitude Sports."
+          }
+        ]
+      },
+      "home_info": {
+        "record": "15-10",
+        "games": 25,
+        "b2b": false,
+        "diff": "+3.4",
+        "last10": "5-5",
+        "home_rec": "7-5",
+        "road_rec": "8-5",
+        "streak": "L3",
+        "injuries": [
+          {
+            "player": "Jrue Holiday",
+            "status": "Out",
+            "updated": "2026-12-15T01:11",
+            "note": "Holiday (shoulder) has been ruled out for Tuesday's game against the Nuggets."
+          },
+          {
+            "player": "Damian Lillard",
+            "status": "Out",
+            "updated": "2026-12-15T01:06",
+            "note": "Lillard (calf) is listed as doubtful for Tuesday's game versus Denver."
+          },
+          {
+            "player": "Toumani Camara",
+            "status": "Day-To-Day",
+            "updated": "2026-12-15T01:06",
+            "note": "Camara (illness) is listed as questionable for Tuesday's game against the Nuggets."
+          },
+          {
+            "player": "Vit Krejci",
+            "status": "Out",
+            "updated": "2026-11-11T19:56",
+            "note": "Krejci underwent surgery on his fractured left ankle Wednesday and will be re-evaluated in eight weeks, Brett Siegel of ClutchPoints.com reports."
+          },
+          {
+            "player": "Shaedon Sharpe",
+            "status": "Out",
+            "updated": "2026-08-24T20:23",
+            "note": "Sharpe suffered a torn meniscus in his knee and is expected to miss six months, per Shams Charania of ESPN."
+          }
+        ]
+      }
+    }
+  ],
+  "notes": [],
+  "season_type": 2
+}
