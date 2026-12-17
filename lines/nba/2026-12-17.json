@@ -1,0 +1,374 @@
+{
+  "sport": "nba",
+  "date": "2026-12-17",
+  "fetched_at": "2026-12-17T14:15:55Z",
+  "credits_remaining": "482",
+  "my_books": [
+    "draftkings",
+    "fanduel"
+  ],
+  "events": [
+    {
+      "id": "e70266663a38061d0040939fdb73dfbf",
+      "commence": "2026-12-18T00:10:00Z",
+      "date": "2026-12-17",
+      "away": "Portland Trail Blazers",
+      "home": "Indiana Pacers",
+      "n_books": 9,
+      "ml": {
+        "away": {
+          "fair": 0.5427,
+          "best": -129,
+          "book": "draftkings",
+          "prices": {
+            "fanduel": -132,
+            "mybookieag": -133,
+            "draftkings": -129,
+            "betmgm": -130,
+            "lowvig": -130,
+            "betonlineag": -132,
+            "betrivers": -129,
+            "betus": -130,
+            "bovada": -130
+          }
+        },
+        "home": {
+          "fair": 0.4573,
+          "best": 112,
+          "book": "fanduel",
+          "prices": {
+            "fanduel": 112,
+            "mybookieag": 109,
+            "draftkings": 109,
+            "betmgm": 110,
+            "lowvig": 114,
+            "betonlineag": 112,
+            "betrivers": 106,
+            "betus": 110,
+            "bovada": 110
+          }
+        }
+      },
+      "espn_id": "401910130",
+      "neutral": false,
+      "away_info": {
+        "record": "15-11",
+        "games": 26,
+        "b2b": false,
+        "diff": "+2.9",
+        "last10": "5-5",
+        "home_rec": "7-6",
+        "road_rec": "8-5",
+        "streak": "L4",
+        "injuries": [
+          {
+            "player": "Yang Hansen",
+            "status": "Out",
+            "updated": "2026-12-16T22:03",
+            "note": "Hansen (ankle) won't play in Thursday's game against the Pacers."
+          },
+          {
+            "player": "Jrue Holiday",
+            "status": "Out",
+            "updated": "2026-12-16T21:54",
+            "note": "Holiday (shoulder) is doubtful to play Thursday in Indiana."
+          },
+          {
+            "player": "Damian Lillard",
+            "status": "Out",
+            "updated": "2026-12-15T20:08",
+            "note": "Lillard (calf) is under review by the NBA's fitness-to-play panel over the possibility of a new blood clot in the same calf he dealt with in 2025 and is awaitin"
+          },
+          {
+            "player": "Vit Krejci",
+            "status": "Out",
+            "updated": "2026-11-11T19:56",
+            "note": "Krejci underwent surgery on his fractured left ankle Wednesday and will be re-evaluated in eight weeks, Brett Siegel of ClutchPoints.com reports."
+          },
+          {
+            "player": "Shaedon Sharpe",
+            "status": "Out",
+            "updated": "2026-08-24T20:23",
+            "note": "Sharpe suffered a torn meniscus in his knee and is expected to miss six months, per Shams Charania of ESPN."
+          }
+        ]
+      },
+      "home_info": {
+        "record": "11-15",
+        "games": 26,
+        "b2b": true,
+        "diff": "+0.1",
+        "last10": "6-4",
+        "home_rec": "6-6",
+        "road_rec": "5-8",
+        "streak": "W2",
+        "injuries": [
+          {
+            "player": "Tyrese Haliburton",
+            "status": "Day-To-Day",
+            "updated": "2026-12-17T01:43",
+            "note": "Haliburton headed straight back to Indiana's locker room due to a leg injury, Scott Agness of FieldhouseFiles.com reports."
+          },
+          {
+            "player": "Johnny Furphy",
+            "status": "Out",
+            "updated": "2026-12-16T16:24",
+            "note": "Indiana recalled Furphy (knee) from the G League's Noblesville Boom on Wednesday."
+          },
+          {
+            "player": "Quenton Jackson",
+            "status": "Out",
+            "updated": "2026-12-04T18:42",
+            "note": "Jackson (foot) is expected to miss 10-to-12 weeks, per Dustin Dopirak of The Indianapolis Star."
+          },
+          {
+            "player": "Ben Sheppard",
+            "status": "Out",
+            "updated": "2026-10-28T21:41",
+            "note": "Head coach Rick Carlise confirmed Sheppard will miss \"months\" after undergoing surgery to repair a torn meniscus in his left knee, Tony East of Forbes.com repor"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bbac99a30df5c40cf51a325fe9bc2847",
+      "commence": "2026-12-18T00:10:00Z",
+      "date": "2026-12-17",
+      "away": "Dallas Mavericks",
+      "home": "Philadelphia 76ers",
+      "n_books": 9,
+      "ml": {
+        "away": {
+          "fair": 0.2834,
+          "best": 245,
+          "book": "fanduel",
+          "prices": {
+            "fanduel": 245,
+            "mybookieag": 234,
+            "betrivers": 250,
+            "draftkings": 243,
+            "betmgm": 230,
+            "bovada": 250,
+            "lowvig": 241,
+            "betonlineag": 237,
+            "betus": 240
+          }
+        },
+        "home": {
+          "fair": 0.7166,
+          "best": -299,
+          "book": "draftkings",
+          "prices": {
+            "fanduel": -300,
+            "mybookieag": -300,
+            "betrivers": -315,
+            "draftkings": -299,
+            "betmgm": -285,
+            "bovada": -300,
+            "lowvig": -287,
+            "betonlineag": -290,
+            "betus": -290
+          }
+        }
+      },
+      "espn_id": "401910131",
+      "neutral": false,
+      "away_info": {
+        "record": "15-10",
+        "games": 25,
+        "b2b": true,
+        "diff": "+1.5",
+        "last10": "7-3",
+        "home_rec": "9-5",
+        "road_rec": "6-5",
+        "streak": "W3",
+        "injuries": [
+          {
+            "player": "Kyrie Irving",
+            "status": "Day-To-Day",
+            "updated": "2026-12-17T11:54",
+            "note": "Irving accumulated five points (2-9 FG, 1-6 3Pt), two rebounds and four assists across 20 minutes during Wednesday's 124-118 win over the Nets, although he exit"
+          },
+          {
+            "player": "P.J. Washington",
+            "status": "Out",
+            "updated": "2026-12-16T23:07",
+            "note": "Washington (finger) will miss at least one week, Mike Curtis of The Dallas Morning News reports."
+          },
+          {
+            "player": "Tobi Lawal",
+            "status": "Out",
+            "updated": "2026-12-16T21:52",
+            "note": "Lawal (ankle) has been ruled out for Wednesday's game against the Nets."
+          },
+          {
+            "player": "Jett Howard",
+            "status": "Out",
+            "updated": "2026-12-16T17:46",
+            "note": "Howard (calf) is available for Saturday's game against the Spurs."
+          },
+          {
+            "player": "Sergio de Larrea",
+            "status": "Out",
+            "updated": "2026-12-16T17:41",
+            "note": "De Larrea (knee) has been ruled out for Wednesday's game against the Nets."
+          },
+          {
+            "player": "Dereck Lively II",
+            "status": "Out",
+            "updated": "2026-12-07T15:11",
+            "note": "Lively (foot) has progressed to non-contact work in team practices and will be re-evaluated in approximately two weeks."
+          },
+          {
+            "player": "Tarik Biberovic",
+            "status": "Out",
+            "updated": "2026-12-01T23:22",
+            "note": "Biberovic (heel) will remain on the inactive list for Wednesday's game against the Magic."
+          }
+        ]
+      },
+      "home_info": {
+        "record": "18-9",
+        "games": 27,
+        "b2b": false,
+        "diff": "-1.0",
+        "last10": "4-6",
+        "home_rec": "10-5",
+        "road_rec": "8-4",
+        "streak": "L4",
+        "injuries": [
+          {
+            "player": "Jaylen Brown",
+            "status": "Out",
+            "updated": "2026-12-16T22:16",
+            "note": "Brown (hamstring) is listed as questionable for Thursday's game against the Mavericks, Adam Aaronson of PhillyVoice.com reports."
+          },
+          {
+            "player": "Labaron Philon Jr.",
+            "status": "Day-To-Day",
+            "updated": "2026-12-16T22:14",
+            "note": "Philon (illness) is questionable for Thursday's game against the Mavericks, Adam Aaronson of PhillyVoice.com reports."
+          },
+          {
+            "player": "Dean Wade",
+            "status": "Out",
+            "updated": "2026-12-16T22:14",
+            "note": "Wade (hamstring) is questionable for Thursday's game versus the Mavericks, Adam Aaronson of PhillyVoice.com reports."
+          },
+          {
+            "player": "Ariel Hukporti",
+            "status": "Out",
+            "updated": "2026-10-06T19:17",
+            "note": "Hukporti has sustained a season-ending ruptured right Achilles tendon, per Shams Charania of ESPN."
+          }
+        ]
+      }
+    },
+    {
+      "id": "1dd29cca19d34e7c3ce46c2f17be593f",
+      "commence": "2026-12-18T02:10:00Z",
+      "date": "2026-12-17",
+      "away": "Atlanta Hawks",
+      "home": "Denver Nuggets",
+      "n_books": 9,
+      "ml": {
+        "away": {
+          "fair": 0.3831,
+          "best": 154,
+          "book": "fanduel",
+          "prices": {
+            "fanduel": 154,
+            "lowvig": 154,
+            "betonlineag": 153,
+            "draftkings": 149,
+            "betrivers": 165,
+            "bovada": 145,
+            "betmgm": 155,
+            "mybookieag": 148,
+            "betus": 150
+          }
+        },
+        "home": {
+          "fair": 0.6169,
+          "best": -178,
+          "book": "draftkings",
+          "prices": {
+            "fanduel": -184,
+            "lowvig": -175,
+            "betonlineag": -175,
+            "draftkings": -178,
+            "betrivers": -200,
+            "bovada": -170,
+            "betmgm": -185,
+            "mybookieag": -183,
+            "betus": -175
+          }
+        }
+      },
+      "espn_id": "401910132",
+      "neutral": false,
+      "away_info": {
+        "record": "15-10",
+        "games": 25,
+        "b2b": false,
+        "diff": "+1.9",
+        "last10": "6-4",
+        "home_rec": "6-5",
+        "road_rec": "9-5",
+        "streak": "L1",
+        "injuries": [
+          {
+            "player": "Mouhamed Gueye",
+            "status": "Out",
+            "updated": "2026-12-16T15:46",
+            "note": "Atlanta recalled Gueye (foot) from the G League's College Park Skyhawks on Tuesday."
+          },
+          {
+            "player": "CJ McCollum",
+            "status": "Out",
+            "updated": "2026-12-15T18:49",
+            "note": "The Hawks announced Tuesday that McCollum (calf) has progressed to basketball activities and will be re-evaluated in approximately 10-to-14 days."
+          },
+          {
+            "player": "Jalen Johnson",
+            "status": "Out",
+            "updated": "2026-12-14T23:24",
+            "note": "Johnson will be re-evaluated in approximately 10-14 days due to a sprained left ankle, Kevin Chouinard of the Hawks' official site reports."
+          },
+          {
+            "player": "Asa Newell",
+            "status": "Out",
+            "updated": "2026-11-17T21:16",
+            "note": "Newell underwent surgery Tuesday for a plantar plate tear in his left great toe, and he will be re-evaluated in approximately four months, Brad Rowland of the L"
+          },
+          {
+            "player": "Henri Veesaar",
+            "status": "Out",
+            "updated": "2026-09-21T19:50",
+            "note": "Veesaar was diagnosed with a torn right ACL and is expected to miss the 2026-27 season, the Hawks announced Monday."
+          }
+        ]
+      },
+      "home_info": {
+        "record": "14-10",
+        "games": 24,
+        "b2b": false,
+        "diff": "-0.4",
+        "last10": "5-5",
+        "home_rec": "5-4",
+        "road_rec": "8-6",
+        "streak": "W2",
+        "injuries": [
+          {
+            "player": "Spencer Jones",
+            "status": "Out",
+            "updated": "2026-12-17T00:06",
+            "note": "Jones (thumb) has been ruled out for Thursday's game against the Hawks."
+          }
+        ]
+      }
+    }
+  ],
+  "notes": [],
+  "season_type": 2
+}
